@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "5edf6493-f9f9-4ec6-af2b-198aeea9bcb5",
+    "Name": "UsrTrafficLight",
+    "ModifiedOnUtc": "\/Date(1771423688000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Traffic light",
+    "DependsOn": []
+  }
+}
